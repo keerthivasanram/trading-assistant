@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celes demo</title><link rel="icon" href="/icon.png"><link rel="stylesheet" href="/app.css"></head>
+<body>
+<header><div class="row"><a class="brand" href="#home"><img src="/icon.png" alt="" width="32" height="32"><b>Celes</b></a>
+<nav id="nav" aria-label="Main"></nav><span class="tag">Sample data · Paper trading</span></div></header>
+<div class="bar row"><span>Sample day <b id="date"></b></span><span class="gap"></span>
+<button data-do="reset">Start again</button><button data-do="month">Run 1 month</button><button class="main" data-do="next">Run next day</button></div>
+<main id="view"></main><div id="err" role="alert"></div>
+<script src="/charts.js"></script><script src="/app.js"></script></body></html>
