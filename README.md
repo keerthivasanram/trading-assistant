@@ -1,5 +1,7 @@
 # Celes demo
 
+**[Project report · Celes · Paper-trading simulator](PROJECT_REPORT.md)**
+
 A small paper-trading app that shows delivery automation, MTF tracking, mutual fund SIPs and market analysis. Every company, fund and price is invented, and it cannot place real orders.
 
 ## Run
